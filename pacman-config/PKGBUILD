@@ -1,7 +1,7 @@
 # Maintainer: Parchlinux
 pkgname=parch-pacman
 destname="/"
-pkgver=27
+pkgver=29
 pkgrel=0
 pkgdesc="parchlinux custom pacman config"
 arch=('any')
