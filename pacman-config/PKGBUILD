@@ -1,7 +1,7 @@
 # Maintainer: Parchlinux
 pkgname=parch-pacman
 destname="/"
-pkgver=29
+pkgver=31
 pkgrel=0
 pkgdesc="parchlinux custom pacman config"
 arch=('any')
@@ -9,7 +9,7 @@ url="https://github.com/parchlinux"
 license=('GPL3')
 makedepends=()
 install="parch.install"
-depends=()
+depends=('parchlinux-keyring')
 conflicts=()
 provides=("${pkgname}")
 options=(!strip !emptydirs)

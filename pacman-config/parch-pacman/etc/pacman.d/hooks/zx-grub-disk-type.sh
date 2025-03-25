@@ -4,7 +4,7 @@
 if [[ -d "/sys/firmware/efi" ]]; then
     # UEFI mode detected
     echo "UEFI system detected. Reinstalling GRUB for UEFI..."
-    grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=Parch
+    grub-install --target=x86_64-efi --efi-directory=/efi --bootloader-id=Parch
 else
     # Legacy (BIOS) mode detected
     echo "Legacy (BIOS) system detected. Reinstalling GRUB for BIOS..."
